@@ -1,0 +1,5 @@
+﻿table,selected_with_data,selected_total,coverage_pct,status
+TLS207 persons/applicants/inventors,13177.0,13218,99.69,available
+TLS230 WIPO technology fields,13173.0,13218,99.66,available
+TLS224 CPC classifications,,13218,,not exported
+TLS209 IPC classifications,13173.0,13218,99.66,available

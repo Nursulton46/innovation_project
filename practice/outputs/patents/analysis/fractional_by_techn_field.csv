@@ -1,0 +1,387 @@
+﻿techn_field_nr,year,n_frac,scope,level,techn_field,techn_sector
+1,2005.0,11.611355248560443,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2006.0,15.914285613571435,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2007.0,16.208333245000006,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2008.0,20.3736263092674,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2009.0,34.790783140836034,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2010.0,33.16165215385426,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2011.0,31.064285774285715,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2012.0,43.1797619547619,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2013.0,26.274999953571434,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2014.0,35.614285696904766,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2015.0,34.37193357548341,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2016.0,51.11309515388889,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2017.0,47.632110886781,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2018.0,40.69189144916084,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2019.0,48.382936443587305,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2020.0,76.86257633837762,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2021.0,61.15729348041389,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2022.0,66.76660165500742,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2023.0,68.60070337690188,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2024.0,70.41180489649045,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+1,2025.0,65.87816265418651,Wave energy — selected patents (SBERT > 0.60),application,"Electrical machinery, apparatus, energy",Electrical engineering
+10,2006.0,1.8,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2007.0,2.1,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2008.0,5.4261904761904765,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2009.0,1.7,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2010.0,1.1666666550000007,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2011.0,3.083333331666667,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2012.0,3.726190473809524,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2013.0,6.7,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2014.0,5.866666682,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2015.0,4.926190481047619,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2016.0,6.526190467142857,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2017.0,7.805555537777779,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2018.0,7.1083333233333335,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2019.0,10.57619049952381,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2020.0,10.610714290714286,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2021.0,14.300432917229438,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2022.0,24.727380963571427,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2023.0,13.764668670730936,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2024.0,16.0016178084359,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+10,2025.0,9.915384616217949,Wave energy — selected patents (SBERT > 0.60),application,Measurement,Instruments
+11,2009.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2011.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2016.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2017.0,0.8333333333333334,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2018.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2019.0,1.0000000016666668,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2020.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2021.0,0.3825757565151516,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2022.0,0.894444438888889,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2023.0,1.4109848546969697,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2024.0,0.39682540142857137,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+11,2025.0,1.0031135493040295,Wave energy — selected patents (SBERT > 0.60),application,Analysis of biological materials,Instruments
+12,2007.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2008.0,1.519047619047619,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2009.0,1.2,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2010.0,1.87499999,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2011.0,0.5000000016666667,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2012.0,1.9166666533333339,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2013.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2014.0,1.1666666686666667,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2015.0,2.283333325333334,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2016.0,2.9444444461111114,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2017.0,5.0125,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2018.0,4.7916666621666675,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2019.0,5.64404759904762,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2020.0,2.6678932027092355,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2021.0,3.08333334,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2022.0,4.094047603095238,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2023.0,0.238095241547619,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2024.0,6.252380959761904,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+12,2025.0,9.991666666666667,Wave energy — selected patents (SBERT > 0.60),application,Control,Instruments
+13,2011.0,1.05,Wave energy — selected patents (SBERT > 0.60),application,Medical technology,Instruments
+13,2014.0,0.16666666866666663,Wave energy — selected patents (SBERT > 0.60),application,Medical technology,Instruments
+13,2015.0,0.16666666866666663,Wave energy — selected patents (SBERT > 0.60),application,Medical technology,Instruments
+13,2024.0,0.07142857142857142,Wave energy — selected patents (SBERT > 0.60),application,Medical technology,Instruments
+13,2025.0,0.07692307692307693,Wave energy — selected patents (SBERT > 0.60),application,Medical technology,Instruments
+14,2005.0,0.8666666533333338,Wave energy — selected patents (SBERT > 0.60),application,Organic fine chemistry,Chemistry
+15,2005.0,0.36858975512820535,Wave energy — selected patents (SBERT > 0.60),application,Biotechnology,Chemistry
+15,2012.0,1.0,Wave energy — selected patents (SBERT > 0.60),application,Biotechnology,Chemistry
+15,2020.0,0.0909090890909091,Wave energy — selected patents (SBERT > 0.60),application,Biotechnology,Chemistry
+15,2023.0,0.375,Wave energy — selected patents (SBERT > 0.60),application,Biotechnology,Chemistry
+16,2005.0,1.733333346666666,Wave energy — selected patents (SBERT > 0.60),application,Pharmaceuticals,Chemistry
+19,2016.0,0.9107142914285713,Wave energy — selected patents (SBERT > 0.60),application,Basic materials chemistry,Chemistry
+19,2017.0,0.5396825271428575,Wave energy — selected patents (SBERT > 0.60),application,Basic materials chemistry,Chemistry
+19,2019.0,0.125,Wave energy — selected patents (SBERT > 0.60),application,Basic materials chemistry,Chemistry
+2,2006.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2011.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2014.0,1.0,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2015.0,3.0,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2017.0,0.33333333666666665,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2019.0,0.8333333266666669,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2020.0,0.4,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2021.0,0.4916666633333335,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2022.0,0.5333333333333334,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2024.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+2,2025.0,1.542857142857143,Wave energy — selected patents (SBERT > 0.60),application,Audio-visual technology,Electrical engineering
+20,2006.0,0.1,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+20,2008.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+20,2012.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+20,2015.0,0.22222222222222224,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+20,2017.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+20,2021.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,"Materials, metallurgy",Chemistry
+21,2006.0,0.49999999500000025,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2008.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2010.0,1.6936507908730165,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2012.0,0.7916666666666667,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2013.0,1.125,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2014.0,0.733333326666667,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2016.0,0.14285714285714285,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2017.0,1.3944444366666668,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2019.0,1.2916666683333333,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2020.0,0.9285714223809526,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2021.0,1.3936274172549032,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2022.0,2.319682529603176,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2023.0,0.9285714385714283,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2024.0,2.942460311325397,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+21,2025.0,1.4797979548989897,Wave energy — selected patents (SBERT > 0.60),application,"Surface technology, coating",Chemistry
+22,2010.0,0.33333332666666693,Wave energy — selected patents (SBERT > 0.60),application,Micro-structural and nano-technology,Chemistry
+23,2006.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2007.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2008.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2009.0,0.5833333333333334,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2011.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2013.0,1.4166666700000001,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2014.0,0.7333333366666667,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2016.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2017.0,1.2,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2019.0,0.7250000000000001,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2020.0,3.3682539948412695,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2021.0,3.9123376550865805,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2022.0,2.414285710476191,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2023.0,1.0227272762121211,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2024.0,2.4702380992619046,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+23,2025.0,2.9512820537948716,Wave energy — selected patents (SBERT > 0.60),application,Chemical engineering,Chemistry
+24,2006.0,0.33333333666666665,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2007.0,0.5833333333333334,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2008.0,1.0833333399999998,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2009.0,1.8761904761904762,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2010.0,5.820707077474747,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2011.0,1.3650793606349207,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2012.0,3.16666666,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2013.0,3.328571420476191,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2014.0,0.999999995,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2015.0,1.1706349301587298,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2016.0,4.083333348809523,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2017.0,5.111111146333332,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2018.0,3.125396845555555,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2019.0,3.4107143114285705,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2020.0,2.4909091090909086,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2021.0,2.142322386895849,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2022.0,0.8657142857142857,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2023.0,1.3690476330952377,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2024.0,4.167460316825396,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+24,2025.0,5.904761887190477,Wave energy — selected patents (SBERT > 0.60),application,Environmental technology,Chemistry
+25,2009.0,0.39215685490196106,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2010.0,2.7166666600000005,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2011.0,1.1166666750000003,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2012.0,1.7083333366666666,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2013.0,0.726190479047619,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2015.0,0.14285714571428565,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2016.0,3.5833333266666667,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2017.0,3.3714285714285714,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2019.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2020.0,1.680303025757576,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2021.0,1.0303029960606074,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2022.0,0.6222222111111115,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2023.0,0.4,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2024.0,1.3472222111111116,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+25,2025.0,0.44444442222222313,Wave energy — selected patents (SBERT > 0.60),application,Handling,Mechanical engineering
+26,2009.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+26,2010.0,0.7499999950000003,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+26,2012.0,0.876190479047619,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+26,2013.0,0.33333332666666693,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+26,2019.0,0.16666666833333332,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+26,2021.0,0.2857142914285713,Wave energy — selected patents (SBERT > 0.60),application,Machine tools,Mechanical engineering
+27,2005.0,174.49835171986447,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2006.0,247.27008564059827,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2007.0,299.91904775309524,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2008.0,454.09740547898656,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2009.0,573.7674803137018,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2010.0,606.9481603574416,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2011.0,587.9589466322367,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2012.0,595.0513432507082,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2013.0,541.6424604007937,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2014.0,588.9773449709178,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2015.0,512.3948053616537,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2016.0,532.2832418721306,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2017.0,527.1652472811801,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2018.0,531.1293707494839,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2019.0,461.416666716746,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2020.0,502.0466949663958,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2021.0,550.8057466147774,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2022.0,430.4496723421468,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2023.0,392.4111236718162,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2024.0,404.34299589070645,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+27,2025.0,318.6126003037473,Wave energy — selected patents (SBERT > 0.60),application,"Engines, pumps, turbines",Mechanical engineering
+29,2005.0,1.3685897551282054,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2007.0,0.3,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2008.0,2.4761904761904763,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2009.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2010.0,1.5833333399999998,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2011.0,0.14285714285714285,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2012.0,0.3269230769230769,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2013.0,0.16666666333333346,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2014.0,0.625,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2015.0,1.25,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2016.0,1.833333326666667,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2017.0,2.116666673333333,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2018.0,2.5602564094871796,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2019.0,2.409523802857143,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2020.0,3.7432900338528143,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2021.0,6.395238097142857,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2022.0,2.8742424327272724,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2023.0,3.6849567019870135,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2024.0,4.299603173761905,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+29,2025.0,3.8554945207875457,Wave energy — selected patents (SBERT > 0.60),application,Other special machines,Mechanical engineering
+3,2005.0,0.5333333333333334,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2007.0,4.599999995,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2010.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2011.0,0.8928571378571429,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2012.0,0.6666666733333331,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2014.0,0.5000000019999999,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2015.0,0.16666666866666663,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2016.0,2.0777777755555555,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2018.0,1.4166666600000002,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2020.0,0.733333326666667,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2022.0,0.75,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2023.0,1.3276515178787878,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2024.0,0.4166666683333333,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+3,2025.0,1.2666666683333334,Wave energy — selected patents (SBERT > 0.60),application,Telecommunications,Electrical engineering
+30,2007.0,1.6666666533333339,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2008.0,0.8333333266666669,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2009.0,2.233333326666667,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2010.0,2.920634930079365,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2011.0,1.833333326666667,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2012.0,0.7857142857142857,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2013.0,0.6666666666666667,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2014.0,2.4999999866666673,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2015.0,1.4761904723809527,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2016.0,1.6596153846153847,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2017.0,1.5333333333333334,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2018.0,1.8095237822222228,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2019.0,0.7690476264285713,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2020.0,0.9707070612121216,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2021.0,3.6079725945707066,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2022.0,1.5909091006060603,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2023.0,1.2492063521428571,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2024.0,1.9761904686904765,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+30,2025.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Thermal processes and apparatus,Mechanical engineering
+31,2005.0,2.259523796190477,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2006.0,0.633333326666667,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2007.0,4.99999999,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2008.0,9.049999986666668,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2009.0,2.5254901965686276,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2010.0,10.50119046104762,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2011.0,9.975000008333334,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2012.0,11.941666593333336,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2013.0,2.6809524035714283,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2014.0,15.274242395606063,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2015.0,23.284776302907648,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2016.0,18.481746013015876,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2017.0,13.197727325058441,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2018.0,10.30952379154762,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2019.0,16.440476216666667,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2020.0,14.215584410627706,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2021.0,9.78264790412482,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2022.0,16.15826329494398,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2023.0,10.483333358333333,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2024.0,6.640584418341992,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+31,2025.0,9.687637380849816,Wave energy — selected patents (SBERT > 0.60),application,Mechanical elements,Mechanical engineering
+32,2005.0,4.476923085128204,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2006.0,8.46007322860806,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2007.0,23.108333328333334,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2008.0,12.10198413920635,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2009.0,19.181232447801122,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2010.0,21.861904723333335,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2011.0,23.018326139516596,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2012.0,33.219352824987794,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2013.0,29.98849209920635,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2014.0,45.375000013333334,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2015.0,36.10995667665224,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2016.0,35.58412694992064,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2017.0,35.857493849139196,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2018.0,40.677608467963374,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2019.0,63.03253965371429,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2020.0,64.38304469390188,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2021.0,60.99267678933261,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2022.0,67.51614815816873,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2023.0,57.62097622337901,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2024.0,54.92121489213126,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+32,2025.0,58.537608737218235,Wave energy — selected patents (SBERT > 0.60),application,Transport,Mechanical engineering
+33,2008.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2011.0,1.2499999800000008,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2012.0,6.78333329166667,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2013.0,0.14285714571428565,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2015.0,4.5,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2016.0,6.533333346666666,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2017.0,3.2857142857142856,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2018.0,6.56666666,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2019.0,0.6,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2020.0,0.0909090890909091,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2022.0,1.1190476223809522,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2024.0,2.0,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+33,2025.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,"Furniture, games",Other fields
+34,2007.0,0.1,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2009.0,0.2,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2012.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2013.0,0.4,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2016.0,1.8333333333333335,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2020.0,0.5666666633333335,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2021.0,0.11111110666666679,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+34,2023.0,0.2857142857142857,Wave energy — selected patents (SBERT > 0.60),application,Other consumer goods,Other fields
+35,2005.0,7.283333306666668,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2006.0,11.28888885888889,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2007.0,31.414285700238096,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2008.0,30.538888854444448,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2009.0,26.68333324166667,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2010.0,36.37543287389611,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2011.0,43.232647839278506,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2012.0,31.10952377904762,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2013.0,35.007142770952385,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2014.0,52.884126921904766,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2015.0,39.58138520816018,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2016.0,53.50952381452381,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2017.0,33.43253968333333,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2018.0,40.73531742896826,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2019.0,37.23333333833333,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2020.0,26.385353557979798,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2021.0,35.25833333666667,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2022.0,31.462337663225107,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2023.0,27.3044372064026,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2024.0,23.175000003333334,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+35,2025.0,25.068265046468532,Wave energy — selected patents (SBERT > 0.60),application,Civil engineering,Other fields
+4,2007.0,0.16666666833333332,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2012.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2017.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2018.0,0.16666666899999996,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2019.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2020.0,0.7142857146428572,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2022.0,1.4333333333333333,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2023.0,1.3743589777930403,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2024.0,2.733333334666667,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+4,2025.0,1.5666666683333335,Wave energy — selected patents (SBERT > 0.60),application,Digital communication,Electrical engineering
+5,2017.0,0.11111110444444479,Wave energy — selected patents (SBERT > 0.60),application,Basic communication processes,Electrical engineering
+5,2023.0,0.4285714171428575,Wave energy — selected patents (SBERT > 0.60),application,Basic communication processes,Electrical engineering
+5,2025.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Basic communication processes,Electrical engineering
+6,2010.0,0.5416666686666667,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2011.0,0.33333333333333337,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2013.0,1.2,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2014.0,3.416666666666667,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2015.0,1.0,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2016.0,1.166666673333333,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2017.0,2.8666666816666666,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2018.0,2.1666666633333334,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2019.0,3.1761904695238097,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2020.0,6.35,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2021.0,5.833333330833333,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2022.0,13.541666648333333,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2023.0,11.899358966102564,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2024.0,13.35873013548052,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+6,2025.0,17.288095229523808,Wave energy — selected patents (SBERT > 0.60),application,Computer technology,Electrical engineering
+7,2009.0,0.75,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2012.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2016.0,1.9,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2017.0,2.6666666733333333,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2018.0,1.1333333333333333,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2019.0,2.4166666733333333,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2020.0,2.6000000066666664,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2021.0,0.833333321666667,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2022.0,1.866666673333333,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2023.0,2.320512829551282,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2024.0,1.824242438484848,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+7,2025.0,3.4285714204761915,Wave energy — selected patents (SBERT > 0.60),application,IT methods for management,Electrical engineering
+8,2008.0,0.9166666600000003,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2009.0,2.1666666683333333,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2010.0,3.249999996666667,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2011.0,1.6833333166666673,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2012.0,0.25,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2014.0,0.16666666833333332,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2015.0,0.9523809609523808,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2018.0,0.11111110444444476,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2019.0,4.766666650476191,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2020.0,0.7666666693333333,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+8,2023.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Semiconductors,Electrical engineering
+9,2012.0,0.5,Wave energy — selected patents (SBERT > 0.60),application,Optics,Instruments
