@@ -1,0 +1,241 @@
+method,focal_id,focal_title,rank,neighbour_id,neighbour_title,cosine
+tfidf,487893550,Novel wave energy power generation device,1,621862267,Marine garbage collecting equipment utilizing tidal energy,0.11238276958465576
+tfidf,487893550,Novel wave energy power generation device,2,364530754,Wave power generation apparatus,0.08355584740638733
+tfidf,487893550,Novel wave energy power generation device,3,379092869,OCEAN-WAVE GENERATOR,0.08302292972803116
+tfidf,487893550,Novel wave energy power generation device,4,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.07633611559867859
+tfidf,487893550,Novel wave energy power generation device,5,605613138,Marine wave friction energy collecting buoy device,0.07316780835390091
+tfidf,487893550,Novel wave energy power generation device,6,481209502,Sea wave electricity generating device,0.06719589978456497
+tfidf,487893550,Novel wave energy power generation device,7,337432837,Sea wave energy storage machine,0.05923423543572426
+tfidf,487893550,Novel wave energy power generation device,8,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.04987284913659096
+tfidf,487893550,Novel wave energy power generation device,9,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.049841031432151794
+tfidf,487893550,Novel wave energy power generation device,10,579591275,Air-cooled low-noise microwave power supply,0.04889391362667084
+tfidf,364530754,Wave power generation apparatus,1,487893550,Novel wave energy power generation device,0.08355584740638733
+tfidf,364530754,Wave power generation apparatus,2,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.0540761761367321
+tfidf,364530754,Wave power generation apparatus,3,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.042588189244270325
+tfidf,364530754,Wave power generation apparatus,4,337432837,Sea wave energy storage machine,0.03943529352545738
+tfidf,364530754,Wave power generation apparatus,5,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.038896653801202774
+tfidf,364530754,Wave power generation apparatus,6,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.03341930732131004
+tfidf,364530754,Wave power generation apparatus,7,605613138,Marine wave friction energy collecting buoy device,0.0332341268658638
+tfidf,364530754,Wave power generation apparatus,8,379092869,OCEAN-WAVE GENERATOR,0.028968703001737595
+tfidf,364530754,Wave power generation apparatus,9,481209502,Sea wave electricity generating device,0.025738153606653214
+tfidf,364530754,Wave power generation apparatus,10,579591275,Air-cooled low-noise microwave power supply,0.02167617343366146
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,487893550,Novel wave energy power generation device,0.07633611559867859
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,538043702,Quickly liftable net cage,0.06638228893280029
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,337432837,Sea wave energy storage machine,0.05694600194692612
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,605613138,Marine wave friction energy collecting buoy device,0.054994385689496994
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,481209502,Sea wave electricity generating device,0.0543188638985157
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.05058414861559868
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,579591275,Air-cooled low-noise microwave power supply,0.04983147233724594
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.04409102723002434
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,621862267,Marine garbage collecting equipment utilizing tidal energy,0.042377158999443054
+tfidf,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,379092869,OCEAN-WAVE GENERATOR,0.04186990112066269
+tfidf,337432837,Sea wave energy storage machine,1,487893550,Novel wave energy power generation device,0.05923423543572426
+tfidf,337432837,Sea wave energy storage machine,2,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.05694600194692612
+tfidf,337432837,Sea wave energy storage machine,3,605613138,Marine wave friction energy collecting buoy device,0.04311513155698776
+tfidf,337432837,Sea wave energy storage machine,4,481209502,Sea wave electricity generating device,0.04147260636091232
+tfidf,337432837,Sea wave energy storage machine,5,364530754,Wave power generation apparatus,0.03943529352545738
+tfidf,337432837,Sea wave energy storage machine,6,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.03555668890476227
+tfidf,337432837,Sea wave energy storage machine,7,613018498,Devices and methods for harvesting kinetic energy,0.03500352054834366
+tfidf,337432837,Sea wave energy storage machine,8,621862267,Marine garbage collecting equipment utilizing tidal energy,0.033712077885866165
+tfidf,337432837,Sea wave energy storage machine,9,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.028933145105838776
+tfidf,337432837,Sea wave energy storage machine,10,538043702,Quickly liftable net cage,0.02832765132188797
+glove,487893550,Novel wave energy power generation device,1,621862267,Marine garbage collecting equipment utilizing tidal energy,0.9829555749893188
+glove,487893550,Novel wave energy power generation device,2,481209502,Sea wave electricity generating device,0.9815969467163086
+glove,487893550,Novel wave energy power generation device,3,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.9812322854995728
+glove,487893550,Novel wave energy power generation device,4,337432837,Sea wave energy storage machine,0.9809631705284119
+glove,487893550,Novel wave energy power generation device,5,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.9797882437705994
+glove,487893550,Novel wave energy power generation device,6,579591275,Air-cooled low-noise microwave power supply,0.979649543762207
+glove,487893550,Novel wave energy power generation device,7,364530754,Wave power generation apparatus,0.9778377413749695
+glove,487893550,Novel wave energy power generation device,8,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.9778337478637695
+glove,487893550,Novel wave energy power generation device,9,605613138,Marine wave friction energy collecting buoy device,0.9761106967926025
+glove,487893550,Novel wave energy power generation device,10,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.9744879007339478
+glove,364530754,Wave power generation apparatus,1,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.9823554158210754
+glove,364530754,Wave power generation apparatus,2,579591275,Air-cooled low-noise microwave power supply,0.9817248582839966
+glove,364530754,Wave power generation apparatus,3,337432837,Sea wave energy storage machine,0.9799590706825256
+glove,364530754,Wave power generation apparatus,4,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.9797204732894897
+glove,364530754,Wave power generation apparatus,5,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.9790356159210205
+glove,364530754,Wave power generation apparatus,6,487893550,Novel wave energy power generation device,0.9778377413749695
+glove,364530754,Wave power generation apparatus,7,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.9765058755874634
+glove,364530754,Wave power generation apparatus,8,481209502,Sea wave electricity generating device,0.9739816188812256
+glove,364530754,Wave power generation apparatus,9,605613138,Marine wave friction energy collecting buoy device,0.9736679792404175
+glove,364530754,Wave power generation apparatus,10,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.9731825590133667
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.9858550429344177
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,605613138,Marine wave friction energy collecting buoy device,0.9823611974716187
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,579591275,Air-cooled low-noise microwave power supply,0.9801241159439087
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,364530754,Wave power generation apparatus,0.9790356159210205
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,337432837,Sea wave energy storage machine,0.9789682030677795
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,538043702,Quickly liftable net cage,0.9774067997932434
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,613018498,Devices and methods for harvesting kinetic energy,0.9771352410316467
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.9762701988220215
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.9733914732933044
+glove,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.9733506441116333
+glove,337432837,Sea wave energy storage machine,1,621862267,Marine garbage collecting equipment utilizing tidal energy,0.9858365058898926
+glove,337432837,Sea wave energy storage machine,2,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.985451340675354
+glove,337432837,Sea wave energy storage machine,3,605613138,Marine wave friction energy collecting buoy device,0.9854376316070557
+glove,337432837,Sea wave energy storage machine,4,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.9853917360305786
+glove,337432837,Sea wave energy storage machine,5,579591275,Air-cooled low-noise microwave power supply,0.9852468967437744
+glove,337432837,Sea wave energy storage machine,6,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.9852132201194763
+glove,337432837,Sea wave energy storage machine,7,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.9839595556259155
+glove,337432837,Sea wave energy storage machine,8,487893550,Novel wave energy power generation device,0.9809631705284119
+glove,337432837,Sea wave energy storage machine,9,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.9801730513572693
+glove,337432837,Sea wave energy storage machine,10,364530754,Wave power generation apparatus,0.9799590706825256
+minilm,487893550,Novel wave energy power generation device,1,364530754,Wave power generation apparatus,0.7235052585601807
+minilm,487893550,Novel wave energy power generation device,2,481209502,Sea wave electricity generating device,0.6844092607498169
+minilm,487893550,Novel wave energy power generation device,3,379092869,OCEAN-WAVE GENERATOR,0.6693618297576904
+minilm,487893550,Novel wave energy power generation device,4,337432837,Sea wave energy storage machine,0.6342592835426331
+minilm,487893550,Novel wave energy power generation device,5,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6038151383399963
+minilm,487893550,Novel wave energy power generation device,6,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.6036403179168701
+minilm,487893550,Novel wave energy power generation device,7,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.5265478491783142
+minilm,487893550,Novel wave energy power generation device,8,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.5163523554801941
+minilm,487893550,Novel wave energy power generation device,9,605613138,Marine wave friction energy collecting buoy device,0.4864184856414795
+minilm,487893550,Novel wave energy power generation device,10,621862267,Marine garbage collecting equipment utilizing tidal energy,0.4600584805011749
+minilm,364530754,Wave power generation apparatus,1,487893550,Novel wave energy power generation device,0.7235052585601807
+minilm,364530754,Wave power generation apparatus,2,379092869,OCEAN-WAVE GENERATOR,0.7213112115859985
+minilm,364530754,Wave power generation apparatus,3,481209502,Sea wave electricity generating device,0.6965576410293579
+minilm,364530754,Wave power generation apparatus,4,337432837,Sea wave energy storage machine,0.6497402787208557
+minilm,364530754,Wave power generation apparatus,5,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6220000982284546
+minilm,364530754,Wave power generation apparatus,6,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.5882800817489624
+minilm,364530754,Wave power generation apparatus,7,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.5526150465011597
+minilm,364530754,Wave power generation apparatus,8,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.545177698135376
+minilm,364530754,Wave power generation apparatus,9,605613138,Marine wave friction energy collecting buoy device,0.5292951464653015
+minilm,364530754,Wave power generation apparatus,10,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.49815404415130615
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,605613138,Marine wave friction energy collecting buoy device,0.47632986307144165
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.4531359076499939
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,487893550,Novel wave energy power generation device,0.4461505115032196
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,364530754,Wave power generation apparatus,0.4330640435218811
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,337432837,Sea wave energy storage machine,0.43191561102867126
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,379092869,OCEAN-WAVE GENERATOR,0.4289247393608093
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,481209502,Sea wave electricity generating device,0.40980151295661926
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.3458558917045593
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,538043702,Quickly liftable net cage,0.3335607647895813
+minilm,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.33193641901016235
+minilm,337432837,Sea wave energy storage machine,1,364530754,Wave power generation apparatus,0.6497402787208557
+minilm,337432837,Sea wave energy storage machine,2,481209502,Sea wave electricity generating device,0.6449366807937622
+minilm,337432837,Sea wave energy storage machine,3,487893550,Novel wave energy power generation device,0.6342592835426331
+minilm,337432837,Sea wave energy storage machine,4,379092869,OCEAN-WAVE GENERATOR,0.6236344575881958
+minilm,337432837,Sea wave energy storage machine,5,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.6199621558189392
+minilm,337432837,Sea wave energy storage machine,6,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.5692112445831299
+minilm,337432837,Sea wave energy storage machine,7,605613138,Marine wave friction energy collecting buoy device,0.5408429503440857
+minilm,337432837,Sea wave energy storage machine,8,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.5357561111450195
+minilm,337432837,Sea wave energy storage machine,9,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.5327356457710266
+minilm,337432837,Sea wave energy storage machine,10,621862267,Marine garbage collecting equipment utilizing tidal energy,0.5271628499031067
+patent_sbert,487893550,Novel wave energy power generation device,1,481209502,Sea wave electricity generating device,0.8089303970336914
+patent_sbert,487893550,Novel wave energy power generation device,2,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.709591805934906
+patent_sbert,487893550,Novel wave energy power generation device,3,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.688678503036499
+patent_sbert,487893550,Novel wave energy power generation device,4,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.687696635723114
+patent_sbert,487893550,Novel wave energy power generation device,5,579591275,Air-cooled low-noise microwave power supply,0.6238267421722412
+patent_sbert,487893550,Novel wave energy power generation device,6,379092869,OCEAN-WAVE GENERATOR,0.6134498119354248
+patent_sbert,487893550,Novel wave energy power generation device,7,21516856,Marine turbine and support with locating device,0.6009311676025391
+patent_sbert,487893550,Novel wave energy power generation device,8,337432837,Sea wave energy storage machine,0.5919938087463379
+patent_sbert,487893550,Novel wave energy power generation device,9,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.5456801652908325
+patent_sbert,487893550,Novel wave energy power generation device,10,364530754,Wave power generation apparatus,0.5382828116416931
+patent_sbert,364530754,Wave power generation apparatus,1,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.6177099347114563
+patent_sbert,364530754,Wave power generation apparatus,2,605613138,Marine wave friction energy collecting buoy device,0.5716155171394348
+patent_sbert,364530754,Wave power generation apparatus,3,487893550,Novel wave energy power generation device,0.5382828116416931
+patent_sbert,364530754,Wave power generation apparatus,4,613018498,Devices and methods for harvesting kinetic energy,0.519417941570282
+patent_sbert,364530754,Wave power generation apparatus,5,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.45226186513900757
+patent_sbert,364530754,Wave power generation apparatus,6,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.43127840757369995
+patent_sbert,364530754,Wave power generation apparatus,7,337432837,Sea wave energy storage machine,0.4275887906551361
+patent_sbert,364530754,Wave power generation apparatus,8,379092869,OCEAN-WAVE GENERATOR,0.4145447611808777
+patent_sbert,364530754,Wave power generation apparatus,9,481209502,Sea wave electricity generating device,0.40042656660079956
+patent_sbert,364530754,Wave power generation apparatus,10,21516856,Marine turbine and support with locating device,0.39074426889419556
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,605613138,Marine wave friction energy collecting buoy device,0.8375382423400879
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.716621994972229
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,379092869,OCEAN-WAVE GENERATOR,0.6710511445999146
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,364530754,Wave power generation apparatus,0.6177099347114563
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,481209502,Sea wave electricity generating device,0.5983984470367432
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.5805860757827759
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.5747332572937012
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.5731405019760132
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,487893550,Novel wave energy power generation device,0.5456801652908325
+patent_sbert,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.5158593654632568
+patent_sbert,337432837,Sea wave energy storage machine,1,379092869,OCEAN-WAVE GENERATOR,0.7656244039535522
+patent_sbert,337432837,Sea wave energy storage machine,2,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.7586178183555603
+patent_sbert,337432837,Sea wave energy storage machine,3,21516856,Marine turbine and support with locating device,0.7392533421516418
+patent_sbert,337432837,Sea wave energy storage machine,4,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.723017692565918
+patent_sbert,337432837,Sea wave energy storage machine,5,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.6817649602890015
+patent_sbert,337432837,Sea wave energy storage machine,6,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.6817598938941956
+patent_sbert,337432837,Sea wave energy storage machine,7,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6141551733016968
+patent_sbert,337432837,Sea wave energy storage machine,8,481209502,Sea wave electricity generating device,0.6083447337150574
+patent_sbert,337432837,Sea wave energy storage machine,9,487893550,Novel wave energy power generation device,0.5919938087463379
+patent_sbert,337432837,Sea wave energy storage machine,10,621862267,Marine garbage collecting equipment utilizing tidal energy,0.5593069791793823
+concepts,487893550,Novel wave energy power generation device,1,481209502,Sea wave electricity generating device,0.8520405888557434
+concepts,487893550,Novel wave energy power generation device,2,337432837,Sea wave energy storage machine,0.7781680822372437
+concepts,487893550,Novel wave energy power generation device,3,379092869,OCEAN-WAVE GENERATOR,0.6908929347991943
+concepts,487893550,Novel wave energy power generation device,4,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.689838707447052
+concepts,487893550,Novel wave energy power generation device,5,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.6867281198501587
+concepts,487893550,Novel wave energy power generation device,6,364530754,Wave power generation apparatus,0.6387353539466858
+concepts,487893550,Novel wave energy power generation device,7,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.6350454092025757
+concepts,487893550,Novel wave energy power generation device,8,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.6317483186721802
+concepts,487893550,Novel wave energy power generation device,9,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.5861976146697998
+concepts,487893550,Novel wave energy power generation device,10,21516856,Marine turbine and support with locating device,0.5312744379043579
+concepts,364530754,Wave power generation apparatus,1,487893550,Novel wave energy power generation device,0.6387353539466858
+concepts,364530754,Wave power generation apparatus,2,605613138,Marine wave friction energy collecting buoy device,0.5889135003089905
+concepts,364530754,Wave power generation apparatus,3,481209502,Sea wave electricity generating device,0.5780348181724548
+concepts,364530754,Wave power generation apparatus,4,613018498,Devices and methods for harvesting kinetic energy,0.4814003109931946
+concepts,364530754,Wave power generation apparatus,5,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.4550391733646393
+concepts,364530754,Wave power generation apparatus,6,337432837,Sea wave energy storage machine,0.4125440716743469
+concepts,364530754,Wave power generation apparatus,7,579591275,Air-cooled low-noise microwave power supply,0.4007294774055481
+concepts,364530754,Wave power generation apparatus,8,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.2920045852661133
+concepts,364530754,Wave power generation apparatus,9,379092869,OCEAN-WAVE GENERATOR,0.2904347777366638
+concepts,364530754,Wave power generation apparatus,10,21516856,Marine turbine and support with locating device,0.2833091616630554
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,379092869,OCEAN-WAVE GENERATOR,0.8484801054000854
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,337432837,Sea wave energy storage machine,0.7930856943130493
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.7893481254577637
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.7770953178405762
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,605613138,Marine wave friction energy collecting buoy device,0.7467819452285767
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,21516856,Marine turbine and support with locating device,0.7323175668716431
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.7163445353507996
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,481209502,Sea wave electricity generating device,0.7038480043411255
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.6758832931518555
+concepts,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.6757702827453613
+concepts,337432837,Sea wave energy storage machine,1,379092869,OCEAN-WAVE GENERATOR,0.8411478996276855
+concepts,337432837,Sea wave energy storage machine,2,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.8153568506240845
+concepts,337432837,Sea wave energy storage machine,3,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.7930856943130493
+concepts,337432837,Sea wave energy storage machine,4,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.787330687046051
+concepts,337432837,Sea wave energy storage machine,5,487893550,Novel wave energy power generation device,0.7781680822372437
+concepts,337432837,Sea wave energy storage machine,6,481209502,Sea wave electricity generating device,0.739604651927948
+concepts,337432837,Sea wave energy storage machine,7,21516856,Marine turbine and support with locating device,0.7358249425888062
+concepts,337432837,Sea wave energy storage machine,8,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.6707911491394043
+concepts,337432837,Sea wave energy storage machine,9,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6697733402252197
+concepts,337432837,Sea wave energy storage machine,10,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.625613808631897
+hybrid,487893550,Novel wave energy power generation device,1,481209502,Sea wave electricity generating device,0.8517289757728577
+hybrid,487893550,Novel wave energy power generation device,2,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.7050509452819824
+hybrid,487893550,Novel wave energy power generation device,3,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.7012587785720825
+hybrid,487893550,Novel wave energy power generation device,4,337432837,Sea wave energy storage machine,0.7003536224365234
+hybrid,487893550,Novel wave energy power generation device,5,379092869,OCEAN-WAVE GENERATOR,0.6861382126808167
+hybrid,487893550,Novel wave energy power generation device,6,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6675363779067993
+hybrid,487893550,Novel wave energy power generation device,7,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.6111251711845398
+hybrid,487893550,Novel wave energy power generation device,8,364530754,Wave power generation apparatus,0.6018075942993164
+hybrid,487893550,Novel wave energy power generation device,9,21516856,Marine turbine and support with locating device,0.5823028683662415
+hybrid,487893550,Novel wave energy power generation device,10,332595488,VIADUCT SUPPORTED BY HYDRODYNAMIC ARRAY,0.5668221712112427
+hybrid,364530754,Wave power generation apparatus,1,605613138,Marine wave friction energy collecting buoy device,0.6052647829055786
+hybrid,364530754,Wave power generation apparatus,2,487893550,Novel wave energy power generation device,0.6018075942993164
+hybrid,364530754,Wave power generation apparatus,3,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.5957080721855164
+hybrid,364530754,Wave power generation apparatus,4,613018498,Devices and methods for harvesting kinetic energy,0.5222592353820801
+hybrid,364530754,Wave power generation apparatus,5,481209502,Sea wave electricity generating device,0.4980089068412781
+hybrid,364530754,Wave power generation apparatus,6,337432837,Sea wave energy storage machine,0.4122426509857178
+hybrid,364530754,Wave power generation apparatus,7,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.38674259185791016
+hybrid,364530754,Wave power generation apparatus,8,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.3845359683036804
+hybrid,364530754,Wave power generation apparatus,9,21516856,Marine turbine and support with locating device,0.3694462776184082
+hybrid,364530754,Wave power generation apparatus,10,379092869,OCEAN-WAVE GENERATOR,0.3656025230884552
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,1,605613138,Marine wave friction energy collecting buoy device,0.8195573687553406
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,2,379092869,OCEAN-WAVE GENERATOR,0.7969480752944946
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,3,481209502,Sea wave electricity generating device,0.7014225721359253
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,4,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.6843134164810181
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,5,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.6822617650032043
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,6,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.6682878136634827
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,7,549529115,Directional shock wave generating device and soft coal seam gas extraction method based on device,0.6675641536712646
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,8,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.6638493537902832
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,9,337432837,Sea wave energy storage machine,0.6554110646247864
+hybrid,619288711,Wave absorbing device and method for driving plate jet flow through wave force,10,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.6477460861206055
+hybrid,337432837,Sea wave energy storage machine,1,379092869,OCEAN-WAVE GENERATOR,0.8378859162330627
+hybrid,337432837,Sea wave energy storage machine,2,484719606,MULTI MEGA WATT OCEAN STREAM ENERGY EXTRACTOR,0.8091495037078857
+hybrid,337432837,Sea wave energy storage machine,3,21516856,Marine turbine and support with locating device,0.7855690121650696
+hybrid,337432837,Sea wave energy storage machine,4,447807814,Caterpillar band moving type ocean current power generating device and power generating method thereof,0.7813723683357239
+hybrid,337432837,Sea wave energy storage machine,5,530487199,"COAST PROTECTIVE SYSTEM AND ENERGY COLLECTOR, THROUGH THE DEVIATION, ATTENUATION OR NEUTRALIZATION OF WAVES (Machine-translation by Google Translate, not legally binding)",0.7003873586654663
+hybrid,337432837,Sea wave energy storage machine,6,487893550,Novel wave energy power generation device,0.7003536224365234
+hybrid,337432837,Sea wave energy storage machine,7,481209502,Sea wave electricity generating device,0.6890712380409241
+hybrid,337432837,Sea wave energy storage machine,8,273497920,WATER CURRENT POWERED GENERATING APPARATUS,0.675471305847168
+hybrid,337432837,Sea wave energy storage machine,9,410139748,STACKED TURBINE WITH VERTICAL AXIS FOR FLOWING WATER,0.6565162539482117
+hybrid,337432837,Sea wave energy storage machine,10,619288711,Wave absorbing device and method for driving plate jet flow through wave force,0.6554110646247864

@@ -1,0 +1,16 @@
+method_a,method_b,k,mean_overlap_share
+tfidf,glove,10,0.6950000000000001
+tfidf,minilm,10,0.63
+tfidf,patent_sbert,10,0.595
+tfidf,concepts,10,0.5599999999999999
+tfidf,hybrid,10,0.575
+glove,minilm,10,0.6649999999999998
+glove,patent_sbert,10,0.635
+glove,concepts,10,0.575
+glove,hybrid,10,0.59
+minilm,patent_sbert,10,0.6950000000000001
+minilm,concepts,10,0.6649999999999998
+minilm,hybrid,10,0.6699999999999999
+patent_sbert,concepts,10,0.79
+patent_sbert,hybrid,10,0.8800000000000001
+concepts,hybrid,10,0.9

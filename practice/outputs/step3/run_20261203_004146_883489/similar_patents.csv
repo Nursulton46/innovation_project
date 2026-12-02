@@ -1,0 +1,51 @@
+method,focal_id,focal_title,rank,neighbour_id,neighbour_title,cosine
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,1,479512709,Matrix type wave power generation equipment,0.15176822245121002
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,2,507016347,Combined type water-pumping energy-storage power generation device by utilizing wave energy,0.1338174045085907
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,3,418808082,Point absorption type wave energy power generation device based on floating platform,0.13233910501003265
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,4,365469091,Oyster type wave power generation device,0.13156865537166595
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,5,563167261,Efficient oscillation floater type wave energy power generation device,0.12129365652799606
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,6,439407806,Ship type wave energy electromagnetic power generation device,0.11799751967191696
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,7,438857692,Annular float type hydraulic sea wave power generator,0.11287820339202881
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,8,568600309,Wave energy and wind energy integrated power generation device suitable for deep sea,0.10939939320087433
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,9,274646969,WAVE POWER CAPTURE SYSTEM AND METHOD,0.10915463417768478
+tfidf,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,10,406364637,"Device of using wind, water and light to generate electricity",0.10569668561220169
+tfidf,408586157,Wing type wave energy generating ship,1,483723950,Multifunctional water-surface garbage collection ship with power generation function,0.129994198679924
+tfidf,408586157,Wing type wave energy generating ship,2,439407806,Ship type wave energy electromagnetic power generation device,0.12422356009483337
+tfidf,408586157,Wing type wave energy generating ship,3,568589245,Offshore monitoring communication buoy utilizing solar energy and wave energy for power generation,0.11265896260738373
+tfidf,408586157,Wing type wave energy generating ship,4,379418276,Semisubmersible double-pressure wave-power generating device,0.11147250235080719
+tfidf,408586157,Wing type wave energy generating ship,5,329293993,Electricity generation by sea waves,0.11006907373666763
+tfidf,408586157,Wing type wave energy generating ship,6,479645898,Wave energy power generation device,0.10282779484987259
+tfidf,408586157,Wing type wave energy generating ship,7,8461043,Curved rope wheel wave energy conversion and power generating system,0.09461114555597305
+tfidf,408586157,Wing type wave energy generating ship,8,336477362,Integrated generator device for producing energy from zero-emission renewable alternative sources respecting and preserving the environment,0.09356873482465744
+tfidf,408586157,Wing type wave energy generating ship,9,485140653,Ship vibration floating plate wave energy converting device and manufacturing method thereof,0.09213457256555557
+tfidf,408586157,Wing type wave energy generating ship,10,495994004,Fluid pressure type wave power generation system and fluid pressure type wave power generation device,0.09058339148759842
+tfidf,439381747,Wave energy absorber,1,421942177,WAVE PISTON DESALINATOR,0.08828695118427277
+tfidf,439381747,Wave energy absorber,2,23699816,WAVE ENERGY EXTRACTION DEVICE,0.08587604761123657
+tfidf,439381747,Wave energy absorber,3,378077955,FLEXIBLE WAVE POWER GENERATOR AGAINST WAVE HEIGHT AND CONTROL METHOD,0.08261168003082275
+tfidf,439381747,Wave energy absorber,4,522755699,"Wave energy absorption, conversion and generation system",0.082342728972435
+tfidf,439381747,Wave energy absorber,5,522744525,Wave power generation platform for charging aircrafts,0.08010493963956833
+tfidf,439381747,Wave energy absorber,6,448728446,Device capable of converting sea wave energy into rotation of shaft for driving power generator to generate power,0.0789167657494545
+tfidf,439381747,Wave energy absorber,7,449578428,POWER GENERATION SYSTEM AND RECIPROCATING MOTION MECHANISM FOR POWER GENERATION SYSTEM,0.07866308093070984
+tfidf,439381747,Wave energy absorber,8,635763014,Multi-degree-of-freedom composite wave energy converter,0.07747245579957962
+tfidf,439381747,Wave energy absorber,9,651681856,Magnetic pendulum type wave power generation device,0.07651413232088089
+tfidf,439381747,Wave energy absorber,10,544172849,Wave energy power generation device,0.07606691122055054
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,1,552945472,Floating type coupling power generation device capable of simultaneously collecting wind energy and wave energy,0.1562211960554123
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,2,649919719,"Offshore operation method, system, equipment and medium",0.14876946806907654
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,3,479645898,Wave energy power generation device,0.13598094880580902
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,4,553754315,Wave power generation device based on frequency modulation mass damping principle,0.12476044148206711
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,5,440255496,Bulwark device and method capable of integrating power generation and sea water desalination,0.12454211711883545
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,6,600501354,Mechanical wave power generation device,0.12147724628448486
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,7,510083803,Complementary energy supply platform of wave energy and wind energy,0.11535968631505966
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,8,8461043,Curved rope wheel wave energy conversion and power generating system,0.11530371010303497
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,9,418808082,Point absorption type wave energy power generation device based on floating platform,0.11245575547218323
+tfidf,521705012,Wave power generation device for capturing energy by utilizing free pendulum,10,635375450,Wave hammer generator,0.10994423925876617
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,1,330388371,Mobile terminal device and control method for saving electric power of mobile terminal device,0.10477762669324875
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,2,441532094,SEA HEAVY POWER OCEAN FACILITY AND SEA HEAVY POWER COMPLEX COMPRISING THE SAME,0.09397939592599869
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,3,470827885,FREELY-CONTROLLED POWER GENERATION APPARATUS,0.09316123276948929
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,4,555280997,Wave-power generating apparatus,0.09172956645488739
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,5,497178169,"WAVE POWER GENERATION SYSTEM, OFFSHORE PLATFORM AND HYDROGEN ENERGY SOURCE BASE",0.08849777281284332
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,6,564349329,A Flow-response small hydro power generation apparatus including a multi-turbine and a control method thereof,0.08197023719549179
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,7,620617605,CURRENT POWER GENERATING DEVICE,0.07896757125854492
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,8,477084408,Controller for pendulum type wave-power generating apparatus,0.07858048379421234
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,9,634435308,Apparatus and method for controlling a tidal power generation system,0.07549433410167694
+tfidf,527147276,Control Method for Maximum Power Traction Point Tracking MPPT of Wave-Power Generator,10,497148291,Spiral blade type wave power generation device,0.07171068340539932
