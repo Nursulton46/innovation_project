@@ -74,37 +74,37 @@ def metrics(links):
                 lotka_slope=fit.slope if fit else np.nan, lotka_p=fit.pvalue if fit else np.nan)
 
 
-# def history_export(step):
-#     """Run on TIP against all fields for applicant PSNs present in the export."""
-#     from sqlalchemy import func
-#     from epo.tipdata.patstat import PatstatClient
-#     from epo.tipdata.patstat.database.models import TLS206_PERSON as P, TLS207_PERS_APPLN as R, TLS201_APPLN as A
-#     people = read(step/"TLS206.csv", ["person_id","psn_id"])
-#     roles = read(step/"TLS207.csv", ["person_id","applt_seq_nr"])
-#     people = people[people.person_id.isin(roles.loc[pd.to_numeric(roles.applt_seq_nr,errors="coerce")>0,"person_id"])]
-#     ids = sorted({int(x) for x in people.psn_id if x.isdecimal() and int(x)>0})
-#     client = PatstatClient(env="PROD")
-#     rows = []
-#     attrs = []
-#     try:
-#         db = client.orm()
-#         for i in range(0,len(ids),400):
-#             batch = ids[i:i+400]
-#             q = db.query(P.psn_id,func.min(A.earliest_filing_year).label("first_patent_year")).select_from(P).join(
-#                 R,R.person_id==P.person_id).join(A,A.appln_id==R.appln_id).filter(
-#                 P.psn_id.in_(batch), R.applt_seq_nr>0, A.earliest_filing_year.between(1900,END)).group_by(P.psn_id)
-#             rows.append(client.df(q))
-#         pids = sorted({int(x) for x in people.person_id if x.isdecimal() and int(x)>0})
-#         for i in range(0,len(pids),400):
-#             attrs.append(client.df(db.query(P.person_id,P.psn_name,P.psn_sector).filter(P.person_id.in_(pids[i:i+400]))))
-#     finally:
-#         client.close_session()
-#     if not rows or not attrs:
-#         raise ValueError("No applicant PSN or person IDs to query.")
-#     for frames, file in [(rows,"applicant_history.csv"),(attrs,"applicant_attributes.csv")]:
-#         tmp=step/(file+".tmp")
-#         pd.concat(frames,ignore_index=True).to_csv(tmp,index=False)
-#         tmp.replace(step/file)
+def history_export(step):
+    """Run on TIP against all fields for applicant PSNs present in the export."""
+    from sqlalchemy import func
+    from epo.tipdata.patstat import PatstatClient
+    from epo.tipdata.patstat.database.models import TLS206_PERSON as P, TLS207_PERS_APPLN as R, TLS201_APPLN as A
+    people = read(step/"TLS206.csv", ["person_id","psn_id"])
+    roles = read(step/"TLS207.csv", ["person_id","applt_seq_nr"])
+    people = people[people.person_id.isin(roles.loc[pd.to_numeric(roles.applt_seq_nr,errors="coerce")>0,"person_id"])]
+    ids = sorted({int(x) for x in people.psn_id if x.isdecimal() and int(x)>0})
+    client = PatstatClient(env="PROD")
+    rows = []
+    attrs = []
+    try:
+        db = client.orm()
+        for i in range(0,len(ids),400):
+            batch = ids[i:i+400]
+            q = db.query(P.psn_id,func.min(A.earliest_filing_year).label("first_patent_year")).select_from(P).join(
+                R,R.person_id==P.person_id).join(A,A.appln_id==R.appln_id).filter(
+                P.psn_id.in_(batch), R.applt_seq_nr>0, A.earliest_filing_year.between(1900,END)).group_by(P.psn_id)
+            rows.append(client.df(q))
+        pids = sorted({int(x) for x in people.person_id if x.isdecimal() and int(x)>0})
+        for i in range(0,len(pids),400):
+            attrs.append(client.df(db.query(P.person_id,P.psn_name,P.psn_sector).filter(P.person_id.in_(pids[i:i+400]))))
+    finally:
+        client.close_session()
+    if not rows or not attrs:
+        raise ValueError("No applicant PSN or person IDs to query.")
+    for frames, file in [(rows,"applicant_history.csv"),(attrs,"applicant_attributes.csv")]:
+        tmp=step/(file+".tmp")
+        pd.concat(frames,ignore_index=True).to_csv(tmp,index=False)
+        tmp.replace(step/file)
 
 
 def gold_scores(path):
